@@ -15,10 +15,6 @@
 | contact_method    	| string    	| phone, email, or none           	|
 | contact_frequency 	| string    	| daily, weekly, monthly, or none 	|
 
-## Goals Table 
-| column_name   	| data_type 	| details      	|
-|---------------	|-----------	|--------------	|
-| user_id       	| integer   	| null: false  	|
-| goalable_id   	| integer   	| null: false  	|
-| goalable_type 	| string    	| null: false  	|
+## Health
+
 
